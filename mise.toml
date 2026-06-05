@@ -1,0 +1,5 @@
+[tools]
+node = "latest"
+"npm:@qiita/qiita-cli" = "1.8.0"
+
+just = "latest"
