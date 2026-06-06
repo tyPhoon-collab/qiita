@@ -8,7 +8,7 @@ Qiita CLI で Qiita 記事を管理するためのリポジトリ。
 public/
 templates/
 README.md
-Justfile
+justfile
 mise.toml
 .gitignore
 ```
@@ -32,6 +32,9 @@ qiita publish --all
 ## 運用メモ
 
 - 記事ファイルは `public/` 配下で管理する
+- 記事ファイル名は `YYYY-MM-DD-topic.md` 形式で統一する
+- ファイル名は変更してよいが、frontmatter の `id` は変更しない
+- 同じ `id` を持つ記事ファイルを複数作らない
 - Organization 投稿する記事は `organization_url_name: nekonata` を設定する
 - `public/.remote/` は Qiita CLI の内部比較用データなので Git 管理しない
 - テンプレートは [`templates/Qiita-記事テンプレート.md`](templates/Qiita-記事テンプレート.md) を使う
