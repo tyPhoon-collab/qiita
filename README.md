@@ -26,6 +26,9 @@ mise.toml
 
 ```bash
 qiita new 2026-06-06-my-new-article
+just top-tags Qiita
+just top-tags-pick
+just tag-info GitHubActions
 qiita preview
 qiita publish --all
 ```
@@ -37,14 +40,18 @@ qiita publish --all
 
 1. `just new YYYY-MM-DD-topic` で記事を作る
 2. [`templates/Qiita-記事テンプレート.md`](templates/Qiita-記事テンプレート.md) を見ながら本文を書く
-3. frontmatter の `title`, `tags`, `organization_url_name` を整える
-4. `just preview`
-5. `just publish`
+3. `just top-tags <keyword>` または `just top-tags-pick` で人気タグを確認する
+4. 必要なら `just tag-info <tag>` でタグの存在と件数を確認する
+5. frontmatter の `title`, `tags`, `organization_url_name` を整える
+6. `just preview`
+7. `just publish`
 
 例:
 
 ```bash
 just new 2026-06-06-my-new-article
+just top-tags Qiita
+just tag-info GitHubActions
 ```
 
 ## 運用メモ
@@ -55,6 +62,7 @@ just new 2026-06-06-my-new-article
 - 新規記事は最初から `YYYY-MM-DD-topic` 形式の basename で `qiita new` する
 - 同じ `id` を持つ記事ファイルを複数作らない
 - basename 指定で publish した場合は、差分がなくても `Updated` になることがある
+- タグ候補は `just top-tags <keyword>` か `just top-tags-pick` で探し、詳細確認は `just tag-info <tag>` を使う
 - Organization 投稿する記事は `organization_url_name: nekonata` を設定する
 - `public/.remote/` は Qiita CLI の内部比較用データなので Git 管理しない
 - テンプレートは [`templates/Qiita-記事テンプレート.md`](templates/Qiita-記事テンプレート.md) を使う
