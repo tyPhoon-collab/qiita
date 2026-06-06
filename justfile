@@ -10,6 +10,9 @@ login:
 pull:
     qiita pull
 
+new basename:
+    qiita new {{basename}}
+
 preview:
     qiita preview
 
@@ -22,4 +25,3 @@ publish-pick:
     [ -n "$file" ] || exit 0
     basename="$(basename "$file" .md)"
     qiita publish "$basename"
-
