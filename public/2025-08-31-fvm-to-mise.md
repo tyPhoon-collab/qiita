@@ -5,7 +5,7 @@ tags:
   - fvm
   - mise
 private: false
-updated_at: '2025-08-31T15:40:52+09:00'
+updated_at: '2026-06-06T15:14:40+09:00'
 id: a301c5f545da1a99dd01
 organization_url_name: nekonata
 slide: false

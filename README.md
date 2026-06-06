@@ -29,12 +29,16 @@ qiita preview
 qiita publish --all
 ```
 
+- `qiita publish --all` は差分がある記事だけを更新する
+- `qiita publish <basename>` は指定した記事を差分の有無に関係なく更新する
+
 ## 運用メモ
 
 - 記事ファイルは `public/` 配下で管理する
 - 記事ファイル名は `YYYY-MM-DD-topic.md` 形式で統一する
 - ファイル名は変更してよいが、frontmatter の `id` は変更しない
 - 同じ `id` を持つ記事ファイルを複数作らない
+- basename 指定で publish した場合は、差分がなくても `Updated` になることがある
 - Organization 投稿する記事は `organization_url_name: nekonata` を設定する
 - `public/.remote/` は Qiita CLI の内部比較用データなので Git 管理しない
 - テンプレートは [`templates/Qiita-記事テンプレート.md`](templates/Qiita-記事テンプレート.md) を使う
