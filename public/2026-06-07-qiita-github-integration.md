@@ -6,8 +6,8 @@ tags:
   - CLI
   - GitHubActions
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-06-07T16:09:17+09:00'
+id: 3e0e4558d77b122e3de3
 organization_url_name: nekonata
 slide: false
 ignorePublish: false
